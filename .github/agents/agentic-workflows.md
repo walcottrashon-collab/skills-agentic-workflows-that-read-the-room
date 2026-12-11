@@ -28,8 +28,9 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 - Do not dispatch workflows to obtain evidence. Compile is not execution
   authorization. Follow [debug-agentic-workflow.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/debug-agentic-workflow.md)
   for execution gates; never bypass a gate or retry authorization failures.
-- Use `gh aw` for authoring and compilation; `copilot` is a separate runtime.
-  Compile Markdown workflows before Actions can execute them.
+- When creating or editing agentic workflows, only create or update the Markdown
+  workflow source. Do not compile it or create/update generated workflow files.
+- `copilot` is a separate runtime.
 - Bash is enabled by default; do not restrict commands unnecessarily.
 - When dispatch is permitted and human-validated, prefer `gh aw run` over
   `gh workflow run`; this grants no authorization.
@@ -57,7 +58,7 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 - **Upgrading workflows**: [upgrade-agentic-workflows.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/upgrade-agentic-workflows.md)
 - **Creating report-generating workflows**: [report.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/report.md)
 - **Creating shared components**: [create-shared-agentic-workflow.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/create-shared-agentic-workflow.md)
-- **Fixing Dependabot workflow-manifest PRs**: [dependabot.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/dependabot.md); never merge manifest-only PRs, update source Markdown, and compile with `--dependabot`.
+- **Fixing Dependabot workflow-manifest PRs**: [dependabot.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/dependabot.md); never merge manifest-only PRs; update only the source Markdown and do not compile it.
 - **Analyzing test coverage**: [test-coverage.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/test-coverage.md)
 - **CLI commands or restricted environments**: [cli-commands.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/cli-commands.md). For logs, use `gh aw logs [workflow-name] --repo HOST/OWNER/REPO`.
 - **Reducing token use or cost**: [token-optimization.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/token-optimization.md)
