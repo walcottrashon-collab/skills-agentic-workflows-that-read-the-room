@@ -19,6 +19,9 @@ tools:
 engine:
   id: copilot
   copilot-sdk: true
+
+model-routing: false
+
 network:
   allowed: [github.blog, github.com, copilot, awesome-copilot.github.com]
 safe-outputs:
