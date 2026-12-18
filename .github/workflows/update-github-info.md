@@ -20,7 +20,7 @@ engine:
   id: copilot
   copilot-sdk: true
 
-model-routing: false
+model: gpt-5.6-luna
 
 network:
   allowed: [github.blog, github.com, copilot, awesome-copilot.github.com]
