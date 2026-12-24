@@ -45,3 +45,5 @@ site/.vercel/
 site/.netlify/
 site/.env
 site/.env.*
+# Ignore locally generated Agentic Workflow diagnostic logs
+/.github/aw/logs/
