@@ -19,8 +19,7 @@ tools:
 engine:
   id: copilot
   copilot-sdk: true
-
-model: gpt-5.6-luna
+model: gpt-5-mini
 
 network:
   allowed: [github.blog, github.com, copilot, awesome-copilot.github.com]
